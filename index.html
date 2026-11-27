@@ -128,7 +128,7 @@
   <h2 class="font-display text-3xl font-semibold mb-10">Paquetes de temporada</h2>
   <div id="packages" class="grid md:grid-cols-3 gap-6"></div>
 </section>
-
+<!--
 <!-- TESTIMONIOS -->
 <section class="max-w-6xl mx-auto px-5 py-16 border-t border-slate-200">
   <h2 class="font-display text-3xl font-semibold mb-10">Testimonios</h2>
@@ -146,7 +146,7 @@
       <p class="text-sm text-slate-600">"Justo lo que necesitábamos para la temporada de lanzamiento."</p>
     </div>
   </div>
-</section>
+</section>-->
 
 <!-- CTA FINAL -->
 <section id="contacto" class="bg-[var(--secondary)] text-white">
@@ -179,7 +179,6 @@
 </a>
 
 <script>
-  // ===== CONFIGURA AQUÍ TUS DATOS REALES =====
   const WHATSAPP_NUMBER = "573011244648"; // reemplaza con tu número, sin + ni espacios
   const EMAIL_ADDRESS = "alesantangeldatabricks@gmail.com";
   const SHOW_VIDEO_SERVICE = true; // cambia a false para ocultar el bloque de Video
@@ -202,9 +201,6 @@
 
   // ---- Portafolio (carrusel) ----
   const CATEGORIES = ["Ropa femenina","Bolsos","Zapatos","Ropa masculina"];
-
-  // Lista aquí los archivos reales de cada categoría (carpeta images/<categoria>/).
-  // Si dejas el arreglo vacío, se muestran 3 placeholders "Imagen pendiente".
   const PORTFOLIO_IMAGES = {
     "Ropa femenina": ["/ropa_femenina/blusa_roja.png", 
                       "/ropa_femenina/Vestido_blanco.png",
@@ -299,9 +295,9 @@
 
   // ---- Paquetes ----
   const PACKAGES = [
-    {name:"Básico", price:"$350.000", items:["[Incluye 1]","[Incluye 2]","[Incluye 3]","[Incluye 4]"], tag:null},
-    {name:"Intermedio", price:"$500.000", items:["[Incluye 1]","[Incluye 2]","[Incluye 3]","[Incluye 4]"], tag:"Más popular"},
-    {name:"Premium", price:"$700.000", items:["[Incluye 1]","[Incluye 2]","[Incluye 3]","[Incluye 4]"], tag:null},
+    {name:"Básico", price:"$350.000", items:["[Fotografías profesionales de hasta 4 productos]","[20 fotografías con modelos para tu producto]","[Copy para hasta 5 publicaciones (incuido el manejo de hashtags]","[Edición y entrega profesional en formato descargable listo para usar]"], tag:null},
+    {name:"Intermedio", price:"$500.000", items:["[Fotografías profesionales de hasta 6 productos]","[40 fotografías con modelos para tu producto]","[Copy para hasta 10 publicaciones (incuido el manejo de hashtags)]","[Edición y entrega profesional en formato descargable listo para usar]"], tag:"Más popular"},
+    {name:"Premium", price:"$700.000", items:["[Fotografías profesionales de hasta 9 productos]","[60 fotografías con modelos para tu producto]","[Copy para hasta 15 publicaciones (incuido el manejo de hashtags)]","[Edición y entrega profesional en formato descargable listo para usar]"], tag:null},
   ];
   const pkgEl = document.getElementById("packages");
   PACKAGES.forEach(p=>{
